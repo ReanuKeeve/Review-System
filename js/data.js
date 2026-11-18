@@ -442,6 +442,33 @@ const reviewData = {
       wordAudio: "assets/audio/banana.mp3",
       sentenceText: "I like bananas.",
       sentenceAudio: "assets/audio/banana-sentence.mp3",
+    },
+    {
+      key: "orange",
+      title: "Orange",
+      image: "assets/images/oranges.webp",
+      alt: "Orange",
+      wordAudio: "assets/audio/oranges.mp3",
+      sentenceText: "I like oranges.",
+      sentenceAudio: "assets/audio/oranges-sentence.mp3",
+    },
+    {
+      key: "grapes",
+      title: "Grapes",
+      image: "assets/images/grapes.webp",
+      alt: "Grapes",
+      wordAudio: "assets/audio/grapes.mp3",
+      sentenceText: "I like grapes.",
+      sentenceAudio: "assets/audio/grapes-sentence.mp3",
+    },
+    {
+      key: "watermelon",
+      title: "Watermelon",
+      image: "assets/images/watermelon.webp",
+      alt: "Watermelon",
+      wordAudio: "assets/audio/watermelon.mp3",
+      sentenceText: "I like watermelon.",
+      sentenceAudio: "assets/audio/watermelon-sentence.mp3",
     }
 
   ],
@@ -778,6 +805,51 @@ const reviewData = {
       wordAudio: "assets/audio/arm.mp3",
       sentenceText: "I have two arms.",
       sentenceAudio: "assets/audio/arm-sentence.mp3"
+    },
+    {
+      key: "head",
+      title: "Head",
+      image: "assets/images/head.webp",
+      alt: "Head",
+      wordAudio: "assets/audio/head.mp3",
+      sentenceText: "This is my head.",
+      sentenceAudio: "assets/audio/head-sentence.mp3"
+    },
+    {
+      key: "foot",
+      title: "Foot",
+      image: "assets/images/foot.webp",
+      alt: "Foot",
+      wordAudio: "assets/audio/foot.mp3",
+      sentenceText: "This is my foot.",
+      sentenceAudio: "assets/audio/foot-sentence.mp3"
+    },
+    {
+      key: "feet",
+      title: "Feet",
+      image: "assets/images/feet.webp",
+      alt: "Feet",
+      wordAudio: "assets/audio/feet.mp3",
+      sentenceText: "I have two feet.",
+      sentenceAudio: "assets/audio/feet-sentence.mp3"
+    },
+    {
+      key: "hair",
+      title: "Hair",
+      image: "assets/images/hair.webp",
+      alt: "Hair",
+      wordAudio: "assets/audio/hair.mp3",
+      sentenceText: "This is my hair.",
+      sentenceAudio: "assets/audio/hair-sentence.mp3"
+    },
+    {
+      key: "hand",
+      title: "Hand",
+      image: "assets/images/hand.webp",
+      alt: "Hand",
+      wordAudio: "assets/audio/hand.mp3",
+      sentenceText: "I have two hands.",
+      sentenceAudio: "assets/audio/hand-sentence.mp3"
     }
   ],
   big: [
@@ -1122,6 +1194,42 @@ const reviewData = {
       wordAudio: "assets/audio/movie-star.mp3",
       sentenceText: "I want to be a movie star.",
       sentenceAudio: "assets/audio/movie-star-sentence.mp3",
+    },
+    {
+      key: "nurse",
+      title: "Nurse",
+      image: "assets/images/nurse.webp",
+      alt: "Nurse",
+      wordAudio: "assets/audio/nurse.mp3",
+      sentenceText: "I want to be a nurse.",
+      sentenceAudio: "assets/audio/nurse-sentence.mp3",
+    },
+    {
+      key: "pirate",
+      title: "Pirate",
+      image: "assets/images/pirate.webp",
+      alt: "Pirate",
+      wordAudio: "assets/audio/pirate.mp3",
+      sentenceText: "I want to be a pirate.",
+      sentenceAudio: "assets/audio/pirate-sentence.mp3",
+    },
+    {
+      key: "treasure",
+      title: "Treasure",
+      image: "assets/images/treasure.webp",
+      alt: "Treasure",
+      wordAudio: "assets/audio/treasure.mp3",
+      sentenceText: "There's a treasure for a pirate.",
+      sentenceAudio: "assets/audio/treasure-sentence.mp3",
+    },
+    {
+      key: 'present',
+      title: 'Present',
+      image: 'assets/images/present.webp',
+      alt: 'Present',
+      wordAudio: 'assets/audio/present.mp3',
+      sentenceText: "There's a present for a nurse.",
+      sentenceAudio: 'assets/audio/present-sentence.mp3',
     }
   ],
 };

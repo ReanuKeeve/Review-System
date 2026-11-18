@@ -212,6 +212,24 @@ const dialogueData = [
         answerAudio: "assets/audio/dialogues/sunday.mp3",
       },
     ],
+  },
+  {
+    id: "boy-or-girl",
+    unit: "Self Introduction",
+    questionText: "Are you a boy or a girl? 你是男孩还是女孩？",
+    questionAudio: "assets/audio/dialogues/boy-or-girl-question.mp3",
+    answers: [
+      {
+        id: "boy",
+        answerText: "I am a boy. 我是男孩。",
+        answerAudio: "assets/audio/dialogues/i-am-a-boy.mp3",
+      },
+      {
+        id: "girl",
+        answerText: "I am a girl. 我是女孩。",
+        answerAudio: "assets/audio/dialogues/i-am-a-girl.mp3",
+      },
+    ],
   }
   /*
   {
