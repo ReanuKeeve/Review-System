@@ -469,6 +469,33 @@ const reviewData = {
       wordAudio: "assets/audio/watermelon.mp3",
       sentenceText: "I like watermelon.",
       sentenceAudio: "assets/audio/watermelon-sentence.mp3",
+    },
+    {
+      key: "beans",
+      title: "Beans",
+      image: "assets/images/beans.webp",
+      alt: "Beans",
+      wordAudio: "assets/audio/beans.mp3",
+      sentenceText: "Beans are good for body.",
+      sentenceAudio: "assets/audio/beans-sentence.mp3",
+    },
+    {
+      key: "carrot",
+      title: "Carrot",
+      image: "assets/images/carrot.webp",
+      alt: "Carrot",
+      wordAudio: "assets/audio/carrot.mp3",
+      sentenceText: "Carrots are good for body.",
+      sentenceAudio: "assets/audio/carrot-sentence.mp3",
+    },
+    {
+      key: "burger",
+      title: "Burger",
+      image: "assets/images/burger.webp",
+      alt: "Burger",
+      wordAudio: "assets/audio/burger.mp3",
+      sentenceText: "Burgers are bad for body.",
+      sentenceAudio: "assets/audio/burger-sentence.mp3",
     }
 
   ],
@@ -850,6 +877,42 @@ const reviewData = {
       wordAudio: "assets/audio/hand.mp3",
       sentenceText: "I have two hands.",
       sentenceAudio: "assets/audio/hand-sentence.mp3"
+    },
+    {
+      key: "mouth",
+      title: "Mouth",
+      image: "assets/images/mouth.webp",
+      alt: "Mouth",
+      wordAudio: "assets/audio/mouth.mp3",
+      sentenceText: "I have a mouth.",
+      sentenceAudio: "assets/audio/mouth-sentence.mp3"
+    },
+    {
+      key: "nose",
+      title: "Nose",
+      image: "assets/images/nose.webp",
+      alt: "Nose",
+      wordAudio: "assets/audio/nose.mp3",
+      sentenceText: "I have a nose.",
+      sentenceAudio: "assets/audio/nose-sentence.mp3"
+    },
+    {
+      key: "leg",
+      title: "Leg",
+      image: "assets/images/leg.webp",
+      alt: "Leg",
+      wordAudio: "assets/audio/leg.mp3",
+      sentenceText: "I have two legs.",
+      sentenceAudio: "assets/audio/leg-sentence.mp3"
+    },
+    {
+      key: "tail",
+      title: "Tail",
+      image: "assets/images/tail.webp",
+      alt: "Tail",
+      wordAudio: "assets/audio/tail.mp3",
+      sentenceText: "I don't have a tail.",
+      sentenceAudio: "assets/audio/tail-sentence.mp3"
     }
   ],
   big: [
@@ -1230,6 +1293,42 @@ const reviewData = {
       wordAudio: 'assets/audio/present.mp3',
       sentenceText: "There's a present for a nurse.",
       sentenceAudio: 'assets/audio/present-sentence.mp3',
+    },
+    {
+      key: 'thin',
+      title: 'Thin',
+      image: 'assets/images/thin.webp',
+      alt: 'Thin',
+      wordAudio: 'assets/audio/thin.mp3',
+      sentenceText: "He is thin.",
+      sentenceAudio: 'assets/audio/thin-sentence.mp3',
+    },
+    {
+      key: 'fat',
+      title: 'Fat',
+      image: 'assets/images/fat.webp',
+      alt: 'Fat',
+      wordAudio: 'assets/audio/fat.mp3',
+      sentenceText: "She is fat.",
+      sentenceAudio: 'assets/audio/fat-sentence.mp3',
+    },
+    {
+      key: 'long-hair',
+      title: 'Long Hair',
+      image: 'assets/images/long-hair.webp', 
+      alt: 'Long Hair',
+      wordAudio: 'assets/audio/long-hair.mp3',
+      sentenceText: "She has long hair.",
+      sentenceAudio: 'assets/audio/long-hair-sentence.mp3',
+    },
+    {
+      key: 'short-hair',
+      title: 'Short Hair',
+      image: 'assets/images/short-hair.webp',
+      alt: 'Short Hair',
+      wordAudio: 'assets/audio/short-hair.mp3',
+      sentenceText: "He has short hair.",
+      sentenceAudio: 'assets/audio/short-hair-sentence.mp3',
     }
   ],
 };
