@@ -496,8 +496,25 @@ const reviewData = {
       wordAudio: "assets/audio/burger.mp3",
       sentenceText: "Burgers are bad for body.",
       sentenceAudio: "assets/audio/burger-sentence.mp3",
+    },
+    {
+      key: "rice",
+      title: "Rice",
+      image: "assets/images/rice.webp",
+      alt: "Rice",
+      wordAudio: "assets/audio/rice.mp3",
+      sentenceText: "Do you like rice?",
+      sentenceAudio: "assets/audio/rice-sentence.mp3",
+    },
+    {
+      key: "egg",
+      title: "Egg",
+      image: "assets/images/egg.webp",
+      alt: "Egg",
+      wordAudio: "assets/audio/egg.mp3",
+      sentenceText: "Do you like eggs?",
+      sentenceAudio: "assets/audio/egg-sentence.mp3",
     }
-
   ],
   middle: [
     {
@@ -913,6 +930,42 @@ const reviewData = {
       wordAudio: "assets/audio/tail.mp3",
       sentenceText: "I don't have a tail.",
       sentenceAudio: "assets/audio/tail-sentence.mp3"
+    },
+    {
+      key: "cow",
+      title: "Cow",
+      image: "assets/images/cow.webp",
+      alt: "Cow",
+      wordAudio: "assets/audio/cow.mp3",
+      sentenceText: "A cow says 'moo'.",
+      sentenceAudio: "assets/audio/cow-sentence.mp3"
+    },
+    {
+      key: "duck",
+      title: "Duck",
+      image: "assets/images/duck.webp",
+      alt: "Duck",
+      wordAudio: "assets/audio/duck.mp3",
+      sentenceText: "A duck says 'quack'.",
+      sentenceAudio: "assets/audio/duck-sentence.mp3"
+    },
+    {
+      key: "horse",
+      title: "Horse",
+      image: "assets/images/horse.webp",
+      alt: "Horse",
+      wordAudio: "assets/audio/horse.mp3",
+      sentenceText: "A horse says 'neigh'.",
+      sentenceAudio: "assets/audio/horse-sentence.mp3"
+    },
+    {
+      key: "donkey",
+      title: "Donkey",
+      image: "assets/images/donkey.webp",
+      alt: "Donkey",
+      wordAudio: "assets/audio/donkey.mp3",
+      sentenceText: "A donkey says 'hee-haw'.",
+      sentenceAudio: "assets/audio/donkey-sentence.mp3"
     }
   ],
   big: [
@@ -1329,6 +1382,42 @@ const reviewData = {
       wordAudio: 'assets/audio/short-hair.mp3',
       sentenceText: "He has short hair.",
       sentenceAudio: 'assets/audio/short-hair-sentence.mp3',
+    },
+    {
+      key: 'curly-hair',
+      title: 'Curly Hair',
+      image: 'assets/images/curly-hair.webp',
+      alt: 'Curly Hair',
+      wordAudio: 'assets/audio/curly-hair.mp3',
+      sentenceText: "She has curly hair.",
+      sentenceAudio: 'assets/audio/curly-hair-sentence.mp3',
+    },
+    {
+      key: 'straight-hair',
+      title: 'Straight Hair',
+      image: 'assets/images/straight-hair.webp',
+      alt: 'Straight Hair',
+      wordAudio: 'assets/audio/straight-hair.mp3',
+      sentenceText: "She has straight hair.",
+      sentenceAudio: 'assets/audio/straight-hair-sentence.mp3',
+    },
+    {
+      key: "tall",
+      title: "Tall",
+      image: "assets/images/tall.webp",
+      alt: "Tall",
+      wordAudio: "assets/audio/tall.mp3",
+      sentenceText: "He is tall.",
+      sentenceAudio: "assets/audio/he-is-tall-sentence.mp3",
+    },
+    {
+      key: "short",
+      title: "Short",
+      image: "assets/images/short.webp",
+      alt: "Short",
+      wordAudio: "assets/audio/short.mp3",
+      sentenceText: "He is short.",
+      sentenceAudio: "assets/audio/he-is-short-sentence.mp3",
     }
   ],
 };

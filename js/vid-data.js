@@ -88,5 +88,29 @@ const videos = [
     title: "What I like to Do",
     thumbnail: "assets/video/v-15.webp",
     file: "assets/video/like-to-do.mp4",
+  },
+  {
+    id: "v-16",
+    title: "Old MacDonald Had a Farm",
+    thumbnail: "assets/video/v-16.webp",
+    file: "assets/video/old-mcdonald.mp4",
+  },
+  {
+    id: "v-17",
+    title: "Tall and Short",
+    thumbnail: "assets/video/v-17.webp",
+    file: "assets/video/tall-and-short.mp4",
+  },
+  {
+    id: "v-18",
+    title: "Do you like Lasagna?",
+    thumbnail: "assets/video/v-18.webp",
+    file: "assets/video/do-you-like.mp4",
+  },
+  {
+    id: "v-19",
+    title: "Five Senses",
+    thumbnail: "assets/video/v-19.webp",
+    file: "assets/video/five-senses.mp4",
   }
 ];
