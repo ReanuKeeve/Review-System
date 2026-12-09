@@ -514,6 +514,24 @@ const reviewData = {
       wordAudio: "assets/audio/egg.mp3",
       sentenceText: "Do you like eggs?",
       sentenceAudio: "assets/audio/egg-sentence.mp3",
+    },
+    {
+      key: "bedroom",
+      title: "Bedroom",
+      image: "assets/images/bedroom.webp",
+      alt: "Bedroom",
+      wordAudio: "assets/audio/bedroom.mp3",
+      sentenceText: "This is a bedroom.",
+      sentenceAudio: "assets/audio/bedroom-sentence.mp3",
+    },
+    {
+      key: "bathroom",
+      title: "Bathroom",
+      image: "assets/images/bathroom.webp",
+      alt: "Bathroom",
+      wordAudio: "assets/audio/bathroom.mp3",
+      sentenceText: "I want to go to bathroom.",
+      sentenceAudio: "assets/audio/bathroom-sentence.mp3",
     }
   ],
   middle: [
@@ -966,6 +984,33 @@ const reviewData = {
       wordAudio: "assets/audio/donkey.mp3",
       sentenceText: "A donkey says 'hee-haw'.",
       sentenceAudio: "assets/audio/donkey-sentence.mp3"
+    },
+    {
+      key: "sheep",
+      title: "Sheep",
+      image: "assets/images/sheep.webp",
+      alt: "Sheep",
+      wordAudio: "assets/audio/sheep.mp3",
+      sentenceText: "A sheep says 'baa'.",
+      sentenceAudio: "assets/audio/sheep-sentence.mp3"
+    },
+    {
+      key: "goat",
+      title: "Goat",
+      image: "assets/images/goat.webp",
+      alt: "Goat",
+      wordAudio: "assets/audio/goat.mp3",
+      sentenceText: "A goat says 'meeh'.",
+      sentenceAudio: "assets/audio/goat-sentence.mp3"
+    },
+    {
+      key: "spider",
+      title: "Spider",
+      image: "assets/images/spider.webp",
+      alt: "Spider",
+      wordAudio: "assets/audio/spider.mp3",
+      sentenceText: "A spider has eight legs.",
+      sentenceAudio: "assets/audio/spider-sentence.mp3"
     }
   ],
   big: [
@@ -1418,6 +1463,42 @@ const reviewData = {
       wordAudio: "assets/audio/short.mp3",
       sentenceText: "He is short.",
       sentenceAudio: "assets/audio/he-is-short-sentence.mp3",
+    },
+    {
+      key: "daughter",
+      title: "Daughter",
+      image: "assets/images/daughter.webp",
+      alt: "Daughter",
+      wordAudio: "assets/audio/daughter.mp3",
+      sentenceText: "She is a daughter.",
+      sentenceAudio: "assets/audio/daughter-sentence.mp3",
+    },
+    {
+      key: "son",
+      title: "Son",
+      image: "assets/images/son.webp",
+      alt: "Son",
+      wordAudio: "assets/audio/son.mp3",
+      sentenceText: "He is a son.",
+      sentenceAudio: "assets/audio/son-sentence.mp3",
+    },
+    {
+      key: "uncle",
+      title: "Uncle",
+      image: "assets/images/uncle.webp",
+      alt: "Uncle",
+      wordAudio: "assets/audio/uncle.mp3",
+      sentenceText: "He is my uncle.",
+      sentenceAudio: "assets/audio/uncle-sentence.mp3",
+    },
+    {
+      key: "aunt",
+      title: "Aunt",
+      image: "assets/images/aunt.webp",
+      alt: "Aunt",
+      wordAudio: "assets/audio/aunt.mp3",
+      sentenceText: "She is my aunt.",
+      sentenceAudio: "assets/audio/aunt-sentence.mp3",  
     }
   ],
 };
