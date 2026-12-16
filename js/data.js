@@ -532,6 +532,24 @@ const reviewData = {
       wordAudio: "assets/audio/bathroom.mp3",
       sentenceText: "I want to go to bathroom.",
       sentenceAudio: "assets/audio/bathroom-sentence.mp3",
+    },
+    {
+      key: "kitchen",
+      title: "Kitchen",
+      image: "assets/images/kitchen.webp",
+      alt: "Kitchen",
+      wordAudio: "assets/audio/kitchen.mp3",
+      sentenceText: "This is a kitchen.",
+      sentenceAudio: "assets/audio/kitchen-sentence.mp3",
+    },
+    {
+      key: "living-room",
+      title: "Living Room",
+      image: "assets/images/living-room.webp",
+      alt: "Living Room",
+      wordAudio: "assets/audio/living-room.mp3",
+      sentenceText: "This is a living room.",
+      sentenceAudio: "assets/audio/living-room-sentence.mp3",
     }
   ],
   middle: [
@@ -1011,6 +1029,42 @@ const reviewData = {
       wordAudio: "assets/audio/spider.mp3",
       sentenceText: "A spider has eight legs.",
       sentenceAudio: "assets/audio/spider-sentence.mp3"
+    },
+    {
+      key: "banana",
+      title: "Banana",
+      image: "assets/images/banana.webp",
+      alt: "Banana",
+      wordAudio: "assets/audio/banana.mp3",
+      sentenceText: "I like bananas.",
+      sentenceAudio: "assets/audio/banana-sentence.mp3"
+    },
+    {
+      key: "cake",
+      title: "Cake",
+      image: "assets/images/cake.webp",
+      alt: "Cake",
+      wordAudio: "assets/audio/cake.mp3",
+      sentenceText: "I like bananas and cakes.",
+      sentenceAudio: "assets/audio/cake-sentence.mp3"
+    },
+    {
+      key: "hamburger",
+      title: "Hamburger",
+      image: "assets/images/hamburger.webp",
+      alt: "Hamburger",
+      wordAudio: "assets/audio/hamburger.mp3",
+      sentenceText: "I don't like hamburgers.",
+      sentenceAudio: "assets/audio/hamburger-sentence.mp3"
+    },
+    {
+      key: "bread",
+      title: "Bread",
+      image: "assets/images/bread.webp",
+      alt: "Bread",
+      wordAudio: "assets/audio/bread.mp3",
+      sentenceText: "I don't like bread and hamburgers.",
+      sentenceAudio: "assets/audio/bread-sentence.mp3"
     }
   ],
   big: [
@@ -1018,7 +1072,7 @@ const reviewData = {
       key: "good-friend",
       title: "Good Friend",
       image: "assets/images/good-friend.webp",
-      alt: "Good Friend",
+      alt: "Good Friend",   
       wordAudio: "assets/audio/good-friend.mp3",
       sentenceText: "He is my good friend!",
       sentenceAudio: "assets/audio/good-friend-sentence-1.mp3",
@@ -1499,6 +1553,42 @@ const reviewData = {
       wordAudio: "assets/audio/aunt.mp3",
       sentenceText: "She is my aunt.",
       sentenceAudio: "assets/audio/aunt-sentence.mp3",  
-    }
+    },
+    {
+      key: "parents",
+      title: "Parents",
+      image: "assets/images/parents.webp",
+      alt: "Parents",
+      wordAudio: "assets/audio/parents.mp3",
+      sentenceText: "These are my parents.",
+      sentenceAudio: "assets/audio/parents-sentence.mp3",
+    },
+    {
+      key: "grandparents",
+      title: "Grandparents",
+      image: "assets/images/grandparents.webp",
+      alt: "Grandparents",
+      wordAudio: "assets/audio/grandparents.mp3",
+      sentenceText: "These are my grandparents.",
+      sentenceAudio: "assets/audio/grandparents-sentence.mp3",
+    },
+    {
+      key: "grandson",
+      title: "Grandson",
+      image: "assets/images/grandson.webp",
+      alt: "Grandson",
+      wordAudio: "assets/audio/grandson.mp3",
+      sentenceText: "He is my grandson.",
+      sentenceAudio: "assets/audio/grandson-sentence.mp3",
+    },
+    {
+      key: "granddaughter",
+      title: "Granddaughter",
+      image: "assets/images/granddaughter.webp",
+      alt: "Granddaughter",
+      wordAudio: "assets/audio/granddaughter.mp3",
+      sentenceText: "She is my granddaughter.",
+      sentenceAudio: "assets/audio/granddaughter-sentence.mp3",
+    },
   ],
 };

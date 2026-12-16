@@ -9,7 +9,7 @@
   </head>
   <body>
     <a class='skip-link' href='#main-content'>Skip to main content</a>
-    <main id='main-content' class='page'>
+    <main id='main-content' class='page' tabindex='-1'>
       <a href='index.html' class='back-link' aria-label='Back to the home page'>&larr; Back</a>
 
       <header class='page-header'>
@@ -17,7 +17,15 @@
         <p id='review-subtitle' class='page-subtitle'>Choose words or sentences to practice.</p>
       </header>
 
-      <div class='mode-tabs' role='tablist' aria-label='Review type'>
+      <div class='review-sort'>
+        <label for='review-sort'>Sort</label>
+        <select id='review-sort' aria-controls='card-container'>
+          <option value='old-first'>Old first</option>
+          <option value='new-first'>New first</option>
+        </select>
+      </div>
+
+      <div class='mode-tabs sticky-mode-tabs' role='tablist' aria-label='Review type'>
         <button id='tab-words' class='mode-tab active' type='button' role='tab' aria-selected='true' aria-controls='card-container'>Words</button>
         <button id='tab-sentences' class='mode-tab' type='button' role='tab' aria-selected='false' aria-controls='card-container'>Sentences</button>
       </div>
@@ -25,6 +33,10 @@
       <section id='card-container' class='card-container' role='tabpanel' aria-labelledby='tab-words'></section>
       <p id='audio-status' class='sr-only' aria-live='polite'></p>
     </main>
+
+    <button id='back-to-top' class='back-to-top' type='button' hidden>
+      <span aria-hidden='true'>&uarr;</span> Back to top
+    </button>
 
     <script src='js/data.js'></script>
     <script src='js/index.js'></script>

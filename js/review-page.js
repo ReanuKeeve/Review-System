@@ -26,6 +26,7 @@ const reviewPageGroups = {
 };
 
 function showInvalidReviewPage() {
+  document.getElementById('review-sort').disabled = true;
   document.title = 'Review Not Found';
   document.getElementById('review-title').textContent = 'Review not found';
   document.getElementById('review-subtitle').textContent = 'Return home and choose a class or learning activity.';

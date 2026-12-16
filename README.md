@@ -63,6 +63,7 @@ Rules
 - `Words` mode: show every card in the group.
 - `Sentences` mode: show only cards with `sentenceAudio`.
 - If sentence mode is unavailable, tab is shown disabled.
+- Sort by `Old first` to keep the group's stored order, or `New first` to reverse it. The choice stays active when switching modes or archive groups.
 - Keyboard users can move through tabs with Left/Right, Home, and End.
 - Skip links and live playback status are available to assistive technology.
 

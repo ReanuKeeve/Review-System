@@ -2,6 +2,7 @@ let currentAudio = null;
 let currentAudioId = null;
 let isPlaying = false;
 let currentMode = 'words';
+let currentSortOrder = 'old-first';
 let currentCards = [];
 let audioRegistry = new Map();
 let audioSourceRegistry = new Map();
@@ -244,6 +245,45 @@ function createCardButton(card) {
   return button;
 }
 
+function createCardImage(card) {
+  const frame = document.createElement('div');
+  frame.className = 'image-frame is-loading';
+  frame.setAttribute('aria-busy', 'true');
+
+  const image = document.createElement('img');
+  image.alt = card.alt || card.title;
+  image.loading = 'lazy';
+  image.decoding = 'async';
+
+  const placeholder = document.createElement('span');
+  placeholder.className = 'image-placeholder';
+  placeholder.textContent = 'Loading image...';
+  placeholder.setAttribute('aria-hidden', 'true');
+
+  const showError = () => {
+    frame.classList.remove('is-loading');
+    frame.setAttribute('aria-busy', 'false');
+    placeholder.textContent = 'Image unavailable.';
+    placeholder.removeAttribute('aria-hidden');
+  };
+
+  image.addEventListener('error', showError, { once: true });
+  image.addEventListener('load', async () => {
+    try {
+      await image.decode();
+      frame.classList.replace('is-loading', 'is-loaded');
+      frame.setAttribute('aria-busy', 'false');
+      placeholder.remove();
+    } catch {
+      showError();
+    }
+  }, { once: true });
+
+  frame.append(image, placeholder);
+  image.src = card.image;
+  return frame;
+}
+
 function renderCards() {
   const container = document.getElementById('card-container');
   if (!container) return;
@@ -252,7 +292,10 @@ function renderCards() {
 
   const cardsToRender = currentMode === 'sentences'
     ? currentCards.filter(hasSentenceAudio)
-    : currentCards;
+    : currentCards.slice();
+
+  // Each group is stored oldest first; leave the source data in that order.
+  if (currentSortOrder === 'new-first') cardsToRender.reverse();
 
   if (cardsToRender.length === 0) {
     const emptyCard = document.createElement('article');
@@ -277,16 +320,7 @@ function renderCards() {
     article.className = 'card';
 
     if (card.image) {
-      const imageFrame = document.createElement('div');
-      imageFrame.className = 'image-frame';
-
-      const img = document.createElement('img');
-      img.src = card.image;
-      img.alt = card.alt || card.title;
-      img.loading = 'lazy';
-
-      imageFrame.appendChild(img);
-      article.appendChild(imageFrame);
+      article.appendChild(createCardImage(card));
     }
 
     const body = document.createElement('div');
@@ -392,6 +426,151 @@ function initTabs() {
   }
 }
 
+function initSort() {
+  const select = document.getElementById('review-sort');
+  if (!select || select.dataset.sortReady === 'true') return;
+
+  select.value = currentSortOrder;
+  const picker = document.createElement('div');
+  picker.className = 'sort-picker';
+  picker.innerHTML = `
+    <button id='review-sort-trigger' class='sort-trigger' type='button'
+      aria-haspopup='listbox' aria-expanded='false' aria-controls='review-sort-options'
+      aria-labelledby='review-sort-label review-sort-current'>
+      <span class='sort-trigger-symbol' aria-hidden='true'>&uarr;</span>
+      <span id='review-sort-current'>Old first</span>
+      <svg class='sort-chevron' aria-hidden='true' viewBox='0 0 16 16' fill='none'>
+        <path d='m4 6 4 4 4-4' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/>
+      </svg>
+    </button>
+    <div id='review-sort-options' class='sort-menu' role='listbox' aria-labelledby='review-sort-label' hidden>
+      <div class='sort-menu-heading' aria-hidden='true'>Card order <span>&#10022;</span></div>
+      <button class='sort-option' type='button' role='option' data-sort-order='old-first' aria-selected='true' tabindex='-1'>
+        <span class='sort-option-icon' aria-hidden='true'>
+          <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'>
+            <circle cx='12' cy='12' r='8.5'/><path d='M12 7v5l3 2'/>
+          </svg>
+        </span>
+        <span class='sort-option-copy'>
+          <span class='sort-option-title'>Old first</span>
+          <span class='sort-option-description'>Earlier favorites</span>
+        </span>
+        <span class='sort-option-check' aria-hidden='true'>&check;</span>
+      </button>
+      <button class='sort-option' type='button' role='option' data-sort-order='new-first' aria-selected='false' tabindex='-1'>
+        <span class='sort-option-icon' aria-hidden='true'>
+          <svg viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'>
+            <path d='m10 3 2.5 6.5L19 12l-6.5 2.5L10 21l-2.5-6.5L1 12l6.5-2.5L10 3ZM19 2v6m-3-3h6'/>
+          </svg>
+        </span>
+        <span class='sort-option-copy'>
+          <span class='sort-option-title'>New first</span>
+          <span class='sort-option-description'>Latest additions</span>
+        </span>
+        <span class='sort-option-check' aria-hidden='true'>&check;</span>
+      </button>
+    </div>
+  `;
+
+  select.after(picker);
+  select.hidden = true;
+  const label = document.querySelector('label[for="review-sort"]');
+  label.id = 'review-sort-label';
+  label.htmlFor = 'review-sort-trigger';
+
+  const trigger = picker.querySelector('.sort-trigger');
+  const menu = picker.querySelector('.sort-menu');
+  const options = Array.from(picker.querySelectorAll('.sort-option'));
+  const updatePicker = () => {
+    picker.querySelector('#review-sort-current').textContent = select.selectedOptions[0].textContent;
+    picker.querySelector('.sort-trigger-symbol').textContent = select.value === 'new-first' ? '\u2193' : '\u2191';
+    options.forEach((option) => {
+      option.setAttribute('aria-selected', String(option.dataset.sortOrder === select.value));
+    });
+  };
+  const closeMenu = (returnFocus = false) => {
+    menu.hidden = true;
+    trigger.setAttribute('aria-expanded', 'false');
+    picker.classList.remove('is-open');
+    if (returnFocus) trigger.focus({ preventScroll: true });
+  };
+  const openMenu = (index = options.findIndex((option) => option.dataset.sortOrder === select.value)) => {
+    menu.hidden = false;
+    const triggerBounds = trigger.getBoundingClientRect();
+    const spaceBelow = window.innerHeight - triggerBounds.bottom;
+    picker.classList.toggle('opens-up', spaceBelow < menu.offsetHeight + 16 && triggerBounds.top > spaceBelow);
+    trigger.setAttribute('aria-expanded', 'true');
+    picker.classList.add('is-open');
+    options[index].focus({ preventScroll: true });
+  };
+
+  trigger.addEventListener('click', () => {
+    if (menu.hidden) openMenu();
+    else closeMenu();
+  });
+  trigger.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !menu.hidden) {
+      event.preventDefault();
+      closeMenu(true);
+    }
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      openMenu(event.key === 'ArrowUp' ? options.length - 1 : undefined);
+    }
+  });
+  options.forEach((option) => {
+    option.addEventListener('click', () => {
+      select.value = option.dataset.sortOrder;
+      select.dispatchEvent(new Event('change', { bubbles: true }));
+      closeMenu(true);
+    });
+  });
+  menu.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' || event.key === 'Tab') {
+      if (event.key === 'Escape') event.preventDefault();
+      closeMenu(true);
+      return;
+    }
+
+    const index = options.indexOf(document.activeElement);
+    let nextIndex;
+    if (event.key === 'ArrowDown') nextIndex = (index + 1) % options.length;
+    if (event.key === 'ArrowUp') nextIndex = (index - 1 + options.length) % options.length;
+    if (event.key === 'Home') nextIndex = 0;
+    if (event.key === 'End') nextIndex = options.length - 1;
+    if (event.key.length === 1 && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      const match = options.findIndex((option) => option.querySelector('.sort-option-title').textContent.toLowerCase().startsWith(event.key.toLowerCase()));
+      if (match !== -1) nextIndex = match;
+    }
+    if (nextIndex !== undefined) {
+      event.preventDefault();
+      options[nextIndex].focus();
+    }
+  });
+  document.addEventListener('pointerdown', (event) => {
+    if (!picker.contains(event.target) && event.target !== label) closeMenu();
+  });
+  picker.addEventListener('focusout', (event) => {
+    if (!picker.contains(event.relatedTarget)) closeMenu();
+  });
+
+  select.addEventListener('change', () => {
+    const order = select.value;
+    if (!['old-first', 'new-first'].includes(order)) return;
+    updatePicker();
+    if (order === currentSortOrder) return;
+
+    currentSortOrder = order;
+    const container = document.getElementById('card-container');
+    if (container) {
+      // Move the existing cards so images and active playback stay intact.
+      container.append(...Array.from(container.children).reverse());
+    }
+  });
+  updatePicker();
+  select.dataset.sortReady = 'true';
+}
+
 function updateCardPage(cards, preferredMode = currentMode) {
   const container = document.getElementById('card-container');
   if (!container || !Array.isArray(cards)) return;
@@ -407,5 +586,28 @@ function updateCardPage(cards, preferredMode = currentMode) {
 
 function initCardPage(cards, defaultMode = 'words') {
   initTabs();
+  initSort();
   updateCardPage(cards, defaultMode);
 }
+
+function initBackToTop() {
+  const button = document.getElementById('back-to-top');
+  if (!button) return;
+
+  const updateVisibility = () => {
+    button.hidden = window.scrollY < 300;
+  };
+
+  button.addEventListener('click', () => {
+    document.getElementById('main-content')?.focus({ preventScroll: true });
+    window.scrollTo({
+      top: 0,
+      behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
+  });
+
+  window.addEventListener('scroll', updateVisibility, { passive: true });
+  updateVisibility();
+}
+
+document.addEventListener('DOMContentLoaded', initBackToTop);
