@@ -550,6 +550,33 @@ const reviewData = {
       wordAudio: "assets/audio/living-room.mp3",
       sentenceText: "This is a living room.",
       sentenceAudio: "assets/audio/living-room-sentence.mp3",
+    },
+    {
+      key: "clock",
+      title: "Clock",
+      image: "assets/images/clock.webp",
+      alt: "Clock",
+      wordAudio: "assets/audio/clock.mp3",
+      sentenceText: "The clock on the wall.",
+      sentenceAudio: "assets/audio/clock-sentence.mp3",
+    },
+    {
+      key: "computer",
+      title: "Computer",
+      image: "assets/images/computer.webp",
+      alt: "Computer",
+      wordAudio: "assets/audio/computer.mp3",
+      sentenceText: "The computer on the table.",
+      sentenceAudio: "assets/audio/computer-sentence.mp3",
+    },
+    {
+      key: "lamp",
+      title: "Lamp",
+      image: "assets/images/lamp.webp",
+      alt: "Lamp",
+      wordAudio: "assets/audio/lamp.mp3",
+      sentenceText: "The lamp on the table.",
+      sentenceAudio: "assets/audio/lamp-sentence.mp3",
     }
   ],
   middle: [
@@ -1065,6 +1092,42 @@ const reviewData = {
       wordAudio: "assets/audio/bread.mp3",
       sentenceText: "I don't like bread and hamburgers.",
       sentenceAudio: "assets/audio/bread-sentence.mp3"
+    },
+    {
+      key: "water",
+      title: "Water",
+      image: "assets/images/water.webp",
+      alt: "Water",
+      wordAudio: "assets/audio/water.mp3",
+      sentenceText: "I want some water, please.",
+      sentenceAudio: "assets/audio/water-sentence.mp3"
+    },
+    {
+      key: "lemonade",
+      title: "Lemonade",
+      image: "assets/images/lemonade.webp",
+      alt: "Lemonade",
+      wordAudio: "assets/audio/lemonade.mp3",
+      sentenceText: "I want some lemonade, please.",
+      sentenceAudio: "assets/audio/lemonade-sentence.mp3"
+    },
+    {
+      key: "chocolate",
+      title: "Chocolate",
+      image: "assets/images/chocolate.webp",
+      alt: "Chocolate",
+      wordAudio: "assets/audio/chocolate.mp3",
+      sentenceText: "I want some chocolate, please.",
+      sentenceAudio: "assets/audio/chocolate-sentence.mp3"
+    },
+    {
+      key: "mango",
+      title: "Mango",
+      image: "assets/images/mango.webp",
+      alt: "Mango",
+      wordAudio: "assets/audio/mango.mp3",
+      sentenceText: "I want some mango, please.",
+      sentenceAudio: "assets/audio/mango-sentence.mp3"
     }
   ],
   big: [
@@ -1590,5 +1653,32 @@ const reviewData = {
       sentenceText: "She is my granddaughter.",
       sentenceAudio: "assets/audio/granddaughter-sentence.mp3",
     },
+    {
+      key: "balcony",
+      title: "Balcony",
+      image: "assets/images/balcony.webp",
+      alt: "Balcony",
+      wordAudio: "assets/audio/balcony.mp3",
+      sentenceText: "The balcony is on the second floor.",
+      sentenceAudio: "assets/audio/balcony-sentence.mp3",
+    },
+    {
+      key: "basement",
+      title: "Basement",
+      image: "assets/images/basement.webp",
+      alt: "Basement",
+      wordAudio: "assets/audio/basement.mp3",
+      sentenceText: "The basement is below the ground floor.",
+      sentenceAudio: "assets/audio/basement-sentence.mp3",
+    },
+    {
+      key: "downstairs",
+      title: "Downstairs",
+      image: "assets/images/downstairs.webp",
+      alt: "Downstairs",
+      wordAudio: "assets/audio/downstairs.mp3",
+      sentenceText: "The basement is downstairs.",
+      sentenceAudio: "assets/audio/downstairs-sentence.mp3",
+    }
   ],
 };
